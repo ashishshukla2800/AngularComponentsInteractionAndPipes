@@ -7,4 +7,10 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'component-interaction';
+  public name = "Ashish Shukla";
+  public message: String = '';
+
+  onChildEvent($event: String) {
+    this.message = $event;
+  }
 }
